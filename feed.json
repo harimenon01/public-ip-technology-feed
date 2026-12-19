@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:50:07.142232Z",
-  "last_successful_at": "2026-12-18T12:50:07.142232Z",
-  "status": "complete",
+  "generated_at": "2026-12-19T12:14:15.594095Z",
+  "last_successful_at": "2026-12-19T12:14:15.594095Z",
+  "status": "partial",
   "coverage_note": "Collection is limited to registered automatic feeds; manual-only and disabled sources are not checked. No claim of comprehensive jurisdiction coverage.",
   "sources": [
     {
@@ -12,13 +12,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 1,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -28,13 +28,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -44,13 +44,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
-      "in_window_count": 17,
+      "in_window_count": 18,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -60,13 +60,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -76,13 +76,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
-      "in_window_count": 14,
+      "in_window_count": 13,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -92,13 +92,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 3,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -108,13 +108,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 68,
-      "accepted_count": 68,
-      "in_window_count": 68,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": 0,
+      "accepted_count": 0,
+      "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -124,13 +124,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 9,
-      "accepted_count": 9,
-      "in_window_count": 9,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": 0,
+      "accepted_count": 0,
+      "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -140,13 +140,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 55,
-      "accepted_count": 55,
-      "in_window_count": 55,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": 0,
+      "accepted_count": 0,
+      "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -156,14 +156,15 @@
       "jurisdiction": "United States",
       "source_type": "court",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 100,
-      "accepted_count": 100,
-      "in_window_count": 74,
-      "invalid_count": 0,
-      "dateless_count": 0,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": null,
+      "accepted_count": null,
+      "in_window_count": null,
+      "invalid_count": null,
+      "dateless_count": null,
       "last_successful_at": "2026-12-18T12:50:07.142232Z",
-      "status": "complete"
+      "status": "failed",
+      "error": "TimeoutError"
     },
     {
       "id": "us-cafc-notices",
@@ -172,14 +173,15 @@
       "jurisdiction": "United States",
       "source_type": "court",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 100,
-      "accepted_count": 100,
-      "in_window_count": 7,
-      "invalid_count": 0,
-      "dateless_count": 0,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": null,
+      "accepted_count": null,
+      "in_window_count": null,
+      "invalid_count": null,
+      "dateless_count": null,
       "last_successful_at": "2026-12-18T12:50:07.142232Z",
-      "status": "complete"
+      "status": "failed",
+      "error": "TimeoutError"
     },
     {
       "id": "epo-news",
@@ -188,13 +190,13 @@
       "jurisdiction": "EPO/EPC",
       "source_type": "IP office",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
-      "raw_count": 1039,
-      "accepted_count": 1039,
-      "in_window_count": 20,
+      "checked_at": "2026-12-19T12:14:15.594095Z",
+      "raw_count": 1041,
+      "accepted_count": 1041,
+      "in_window_count": 21,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -204,13 +206,13 @@
       "jurisdiction": "EPO/EPC",
       "source_type": "IP tribunal",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 114,
       "accepted_count": 114,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -220,13 +222,13 @@
       "jurisdiction": "International",
       "source_type": "IP organisation",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -236,13 +238,13 @@
       "jurisdiction": "International",
       "source_type": "IP organisation",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 1,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -252,13 +254,13 @@
       "jurisdiction": "Canada",
       "source_type": "IP office",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 12,
       "accepted_count": 12,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -268,13 +270,13 @@
       "jurisdiction": "Canada",
       "source_type": "government innovation",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 50,
       "accepted_count": 50,
-      "in_window_count": 31,
+      "in_window_count": 32,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -284,13 +286,13 @@
       "jurisdiction": "Canada",
       "source_type": "government research",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 32,
       "accepted_count": 32,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -300,13 +302,13 @@
       "jurisdiction": "Canada",
       "source_type": "government energy",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 50,
       "accepted_count": 50,
-      "in_window_count": 50,
+      "in_window_count": 48,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -316,13 +318,13 @@
       "jurisdiction": "United States",
       "source_type": "government research",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 7,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -332,13 +334,13 @@
       "jurisdiction": "United States",
       "source_type": "government technology",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 1,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -348,13 +350,13 @@
       "jurisdiction": "United States",
       "source_type": "government commercialisation",
       "language": "en",
-      "checked_at": "2026-12-18T12:50:07.142232Z",
+      "checked_at": "2026-12-19T12:14:15.594095Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-18T12:50:07.142232Z",
+      "last_successful_at": "2026-12-19T12:14:15.594095Z",
       "status": "complete"
     },
     {
@@ -471,6 +473,62 @@
     }
   ],
   "items": [
+    {
+      "id": "4b5c9c5254e72b125378699c",
+      "title": "Web Filing closes on 18 January 2027",
+      "url": "https://www.gov.uk/government/news/new-digital-patents-services-have-launched",
+      "source": "UK Intellectual Property Office",
+      "source_id": "uk-ipo",
+      "published_at": "2026-12-18T16:40:31Z",
+      "topics": [
+        "intellectual property"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "UK",
+      "source_type": "government",
+      "language": "en"
+    },
+    {
+      "id": "231fe776538077b6ac312081",
+      "title": "Energy reforms to restore public control to bring down bills",
+      "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+      "source": "UK Energy Security and Net Zero",
+      "source_id": "uk-energy",
+      "published_at": "2026-12-18T14:00:41Z",
+      "topics": [
+        "energy"
+      ],
+      "domains": [
+        "technology",
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "UK",
+      "source_type": "government",
+      "language": "en"
+    },
+    {
+      "id": "545322605e0dfdc13479279d",
+      "title": "Canada invests in the future of green steel and strengthens its leadership in critical minerals processing",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
+      "source": "Innovation Science and Economic Development Canada",
+      "source_id": "canada-innovation",
+      "published_at": "2026-12-18T13:40:58Z",
+      "topics": [
+        "innovation"
+      ],
+      "domains": [
+        "research",
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "Canada",
+      "source_type": "government innovation",
+      "language": "en"
+    },
     {
       "id": "4c49d81051a69651b47481e6",
       "title": "Open letter on Connections Reform Gate 2 Phase 2 reset",
@@ -2995,6 +3053,42 @@
       "summary": "",
       "jurisdiction": "International",
       "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fa11ad9893c523ed356484ca",
+      "title": "Lithuania launches new digital patent portfolio service developed with EPO",
+      "url": "https://www.epo.org/en/news-events/news/lithuania-launches-new-digital-patent-portfolio-service-developed-epo",
+      "source": "European Patent Office news",
+      "source_id": "epo-news",
+      "published_at": "2026-12-18T04:17:10Z",
+      "topics": [
+        "intellectual property"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "EPO/EPC",
+      "source_type": "IP office",
+      "language": "en"
+    },
+    {
+      "id": "3cc42e1e8d4d94ea666f9ada",
+      "title": "European Commission hails progress of the Unitary Patent system",
+      "url": "https://www.epo.org/en/news-events/news/european-commission-hails-progress-unitary-patent-system",
+      "source": "European Patent Office news",
+      "source_id": "epo-news",
+      "published_at": "2026-12-18T04:06:23Z",
+      "topics": [
+        "intellectual property"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "EPO/EPC",
+      "source_type": "IP office",
       "language": "en"
     },
     {
@@ -7946,101 +8040,6 @@
       "id": "84020249cac58eb9c634b0bc",
       "title": "From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems",
       "url": "https://arxiv.org/abs/2612.24608",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-16T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "c5413eef487e739a133450ee",
-      "title": "Confounding and the Giffen Paradox",
-      "url": "https://arxiv.org/abs/2612.24644",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-16T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f78d0a994ee58d211d5a394b",
-      "title": "Boosting-Based Device Selection for Synthesizing the Hardware Architecture of Automated Process Control Systems",
-      "url": "https://arxiv.org/abs/2612.24655",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-16T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0dfef9fd10f5e75e09a3245c",
-      "title": "Random Forest Based Classification of Phase, Neutral, and Ground Faults in Multi-Grounded Four-Wire Distribution Feeders",
-      "url": "https://arxiv.org/abs/2612.24666",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-16T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3dd78189bee9db2edd9e32db",
-      "title": "From Best-Arm to Best-Mode Identification",
-      "url": "https://arxiv.org/abs/2612.24989",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-16T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "cb0c6711a9a265d9fde6fade",
-      "title": "Interacting particle systems for discrete-time Kullback--Leibler (KL) control",
-      "url": "https://arxiv.org/abs/2612.25017",
       "source": "arXiv Systems and Control",
       "source_id": "arxiv-systems",
       "published_at": "2026-12-16T05:00:00Z",
