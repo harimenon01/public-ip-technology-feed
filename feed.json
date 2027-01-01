@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:35:30.319023Z",
-  "last_successful_at": "2026-12-31T14:35:30.319023Z",
+  "generated_at": "2027-01-01T14:59:22.359312Z",
+  "last_successful_at": "2027-01-01T14:59:22.359312Z",
   "status": "complete",
   "coverage_note": "Collection is limited to registered automatic feeds; manual-only and disabled sources are not checked. No claim of comprehensive jurisdiction coverage.",
   "sources": [
@@ -12,13 +12,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 3,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -28,13 +28,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -44,13 +44,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
-      "in_window_count": 12,
+      "in_window_count": 13,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -60,13 +60,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -76,13 +76,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 7,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -92,13 +92,13 @@
       "jurisdiction": "UK",
       "source_type": "government",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 20,
       "accepted_count": 20,
       "in_window_count": 3,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -108,13 +108,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
-      "raw_count": 53,
-      "accepted_count": 53,
-      "in_window_count": 53,
+      "checked_at": "2027-01-01T14:59:22.359312Z",
+      "raw_count": 59,
+      "accepted_count": 59,
+      "in_window_count": 59,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -124,13 +124,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
-      "raw_count": 22,
-      "accepted_count": 22,
-      "in_window_count": 22,
+      "checked_at": "2027-01-01T14:59:22.359312Z",
+      "raw_count": 19,
+      "accepted_count": 19,
+      "in_window_count": 19,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -140,13 +140,13 @@
       "jurisdiction": "International",
       "source_type": "research preprints",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
-      "raw_count": 33,
-      "accepted_count": 33,
-      "in_window_count": 33,
+      "checked_at": "2027-01-01T14:59:22.359312Z",
+      "raw_count": 51,
+      "accepted_count": 51,
+      "in_window_count": 51,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -156,13 +156,13 @@
       "jurisdiction": "United States",
       "source_type": "court",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 100,
       "accepted_count": 100,
-      "in_window_count": 85,
+      "in_window_count": 86,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -172,13 +172,13 @@
       "jurisdiction": "United States",
       "source_type": "court",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 100,
       "accepted_count": 100,
-      "in_window_count": 6,
+      "in_window_count": 5,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -188,13 +188,13 @@
       "jurisdiction": "EPO/EPC",
       "source_type": "IP office",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 1043,
       "accepted_count": 1043,
-      "in_window_count": 16,
+      "in_window_count": 15,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -204,13 +204,13 @@
       "jurisdiction": "EPO/EPC",
       "source_type": "IP tribunal",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 114,
       "accepted_count": 114,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -220,13 +220,13 @@
       "jurisdiction": "International",
       "source_type": "IP organisation",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -236,13 +236,13 @@
       "jurisdiction": "International",
       "source_type": "IP organisation",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -252,13 +252,13 @@
       "jurisdiction": "Canada",
       "source_type": "IP office",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 12,
       "accepted_count": 12,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -268,13 +268,13 @@
       "jurisdiction": "Canada",
       "source_type": "government innovation",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 50,
       "accepted_count": 50,
       "in_window_count": 25,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -284,13 +284,13 @@
       "jurisdiction": "Canada",
       "source_type": "government research",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 32,
       "accepted_count": 32,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -300,13 +300,13 @@
       "jurisdiction": "Canada",
       "source_type": "government energy",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 50,
       "accepted_count": 50,
-      "in_window_count": 27,
+      "in_window_count": 25,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -316,13 +316,13 @@
       "jurisdiction": "United States",
       "source_type": "government research",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 10,
       "accepted_count": 10,
-      "in_window_count": 6,
+      "in_window_count": 5,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -332,13 +332,13 @@
       "jurisdiction": "United States",
       "source_type": "government technology",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 1,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -348,13 +348,13 @@
       "jurisdiction": "United States",
       "source_type": "government commercialisation",
       "language": "en",
-      "checked_at": "2026-12-31T14:35:30.319023Z",
+      "checked_at": "2027-01-01T14:59:22.359312Z",
       "raw_count": 10,
       "accepted_count": 10,
       "in_window_count": 0,
       "invalid_count": 0,
       "dateless_count": 0,
-      "last_successful_at": "2026-12-31T14:35:30.319023Z",
+      "last_successful_at": "2027-01-01T14:59:22.359312Z",
       "status": "complete"
     },
     {
@@ -471,6 +471,2415 @@
     }
   ],
   "items": [
+    {
+      "id": "a383aae7e6b31d22c4abf875",
+      "title": "Support to give millions breathing space comes into force",
+      "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+      "source": "UK Energy Security and Net Zero",
+      "source_id": "uk-energy",
+      "published_at": "2027-01-01T10:22:54Z",
+      "topics": [
+        "energy"
+      ],
+      "domains": [
+        "technology",
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "UK",
+      "source_type": "government",
+      "language": "en"
+    },
+    {
+      "id": "153be2843d0b72e0b0a89fdb",
+      "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+      "url": "https://arxiv.org/abs/2612.49177",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b7274f2c802c4d92b7260c8d",
+      "title": "Electronic Structure at the Metal-Organic Interface of Discrete NDI-T2 Oligomers on Ag",
+      "url": "https://arxiv.org/abs/2612.49218",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "e95c40eddf24097675d17cd2",
+      "title": "Vacancy relays suppress backward hopping in ion-conducting glasses",
+      "url": "https://arxiv.org/abs/2612.49376",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b553860068dd20d6dda876c2",
+      "title": "Predicting failure of brittle solids under multi-axial and thermo-mechanical loading using the strength-augmented phase-field fracture model",
+      "url": "https://arxiv.org/abs/2612.49393",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "2bd6dbc84b0f86ab4397d538",
+      "title": "Crystallization and phase transitions of nonlocal continuous medium",
+      "url": "https://arxiv.org/abs/2612.49396",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "873af9ab7406a167632666a2",
+      "title": "Microstructure polarization and the origin of the Bauschinger effect: insights from dislocation dynamics",
+      "url": "https://arxiv.org/abs/2612.49407",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "123bf311553335a9ac9f60c4",
+      "title": "Calphad model optimization, uncertainty quantification, and experimental design from analytical Jansson derivatives",
+      "url": "https://arxiv.org/abs/2612.49566",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "944f402b7efcbe36d58b2d70",
+      "title": "Temperature-dependent Phonons and the Gr\\\"uneisen Parameter of Tantalum",
+      "url": "https://arxiv.org/abs/2612.49585",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "db67f245cc5648eb828b28b9",
+      "title": "Light-induced orbital magnetization and Kerr response of metals",
+      "url": "https://arxiv.org/abs/2612.49631",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "aacc18894e7571beb2e6c5ce",
+      "title": "Electrical generation of phonon angular momentum in a chiral conductor",
+      "url": "https://arxiv.org/abs/2612.49749",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "c13d4d3659fd6e54fabefefc",
+      "title": "Language models infer atomic structures from multimodal characterization data",
+      "url": "https://arxiv.org/abs/2612.49797",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "6ca6503198e516a9b77fd9b2",
+      "title": "Nonlinear Optical Hallmarks of Layer-Stacking in MoS$_2$ Bilayers",
+      "url": "https://arxiv.org/abs/2612.49901",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "1d9c85b86b27908803d5e154",
+      "title": "Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations",
+      "url": "https://arxiv.org/abs/2612.49902",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "c0ca5618f8ee3365d53a84c5",
+      "title": "Relativistic dynamics of the sliding ferroelectric domain wall",
+      "url": "https://arxiv.org/abs/2612.49917",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "5f76347e9393b6a554dc79dc",
+      "title": "Harmonic control of anharmonic thermal transport in cubic boron arsenide",
+      "url": "https://arxiv.org/abs/2612.49935",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "93b16e5d39af81ce9f39ba98",
+      "title": "A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus",
+      "url": "https://arxiv.org/abs/2612.50202",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "29ea1311d6a7b86565ba7016",
+      "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+      "url": "https://arxiv.org/abs/2612.50338",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "5114567c4a6e014671f840c9",
+      "title": "On-chip electron paramagnetic resonance with radioactive ion beams at ISOLDE",
+      "url": "https://arxiv.org/abs/2612.50354",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "63fb3c0110b09aecc0e04bb7",
+      "title": "Manipulating magnetic phases in FeRh: Field-induced rotation of moments vs. ultrafast laser-quenching from first principles",
+      "url": "https://arxiv.org/abs/2612.50379",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fc4ecdd67b74887d6f6cf401",
+      "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+      "url": "https://arxiv.org/abs/2612.50460",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "e4546c3f6a34d25261f7f893",
+      "title": "No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces",
+      "url": "https://arxiv.org/abs/2612.50715",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "af503522bbd289dc70e36097",
+      "title": "Anisotropic high and low-frequency Raman polar response in group IV Metal Monochalcogenide Germanium Selenide",
+      "url": "https://arxiv.org/abs/2612.50732",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "4ab01919d7b9950d521fd44f",
+      "title": "QPty: A high-performance software package for efficient and robust electron ptychography",
+      "url": "https://arxiv.org/abs/2612.50740",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b487d707ed44c256f26ed5f1",
+      "title": "Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance",
+      "url": "https://arxiv.org/abs/2612.50763",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "8f39f3ff1c03cfd6d86aab64",
+      "title": "Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials",
+      "url": "https://arxiv.org/abs/2612.50794",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "87f2859473aeeaa065137b42",
+      "title": "A universal model for quasiparticle electronic structure",
+      "url": "https://arxiv.org/abs/2612.50927",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "c2c1d3cbdd596d3cc5e632fa",
+      "title": "Core-Level Binding Energies, Chemical States, and Electronic Structure of Metal Sulfide Thin Films of Eu$_3$S$_4$, EuS, HfS$_2$, MoS$_2$, and ReS$_2$ Studied by Depth-Resolved XPS",
+      "url": "https://arxiv.org/abs/2612.50969",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f4ce83da9922e7a670d18daf",
+      "title": "Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing",
+      "url": "https://arxiv.org/abs/2612.51056",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "93a8c0f89a9dc8285d43947c",
+      "title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
+      "url": "https://arxiv.org/abs/2612.51106",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a68a0f3b2da22d6f0f124ce6",
+      "title": "Writing ferroelastic order with light",
+      "url": "https://arxiv.org/abs/2612.51125",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "22d988b717053a78c048d35d",
+      "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+      "url": "https://arxiv.org/abs/2612.51140",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0d56a1097dab6ddfd7799f3e",
+      "title": "Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2",
+      "url": "https://arxiv.org/abs/2612.51151",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fda8076c9d945f00c8946e4a",
+      "title": "A generative algorithm for atomically heterogeneous materials",
+      "url": "https://arxiv.org/abs/2612.51200",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "cdfb6f37e3b57b48fd8fa15d",
+      "title": "Electronic topology and transport in CP2K: From topological quantum chemistry to spectral localizers",
+      "url": "https://arxiv.org/abs/2612.43977",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "831c84507222773a5575dc49",
+      "title": "Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet",
+      "url": "https://arxiv.org/abs/2612.49193",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "570efca03167d967cbb6f2c1",
+      "title": "Terahertz signatures of Non-Markovian polarization dynamics",
+      "url": "https://arxiv.org/abs/2612.49416",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "04194a1cacf01c9eed6a1bcc",
+      "title": "Atomic structures from composition and collision area",
+      "url": "https://arxiv.org/abs/2612.49554",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "1d05698be2ed0d898ecd3408",
+      "title": "Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2",
+      "url": "https://arxiv.org/abs/2612.49634",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "9f0ccc71b3cd6991c77a056f",
+      "title": "A New Framework for Derivative Structure Enumeration via Translation Quotient Structures",
+      "url": "https://arxiv.org/abs/2612.49862",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a8856de1ee71012e82c4ea74",
+      "title": "Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$",
+      "url": "https://arxiv.org/abs/2612.49970",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "10f1280dbcaee0881dda3649",
+      "title": "Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons",
+      "url": "https://arxiv.org/abs/2612.50150",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "e918cf7e21b10a6e2261a5c1",
+      "title": "Time-resolved core-resonant self-diffraction spectroscopy: a perspective",
+      "url": "https://arxiv.org/abs/2612.50473",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a66d6ad8815255148b30e3d0",
+      "title": "Magnetic properties of a honeycomb lattice antiferromagnet Ba8CoTa6O24",
+      "url": "https://arxiv.org/abs/2612.50485",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "61c6b33f57b5855c7932121b",
+      "title": "The Analyst | XPS: a program for the analysis of X-ray photoelectron spectra by people and AI agents",
+      "url": "https://arxiv.org/abs/2612.50572",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b674209a384a0c86b0c831c1",
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+      "url": "https://arxiv.org/abs/2612.50677",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b24679bc67076936e2dad89e",
+      "title": "Interlayer coupling controls angular spectral reconstruction in twisted graphene",
+      "url": "https://arxiv.org/abs/2612.50721",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fee99f95d50641370692ee10",
+      "title": "Three-dimensional hydroelectromechanical modelling and shape optimisation of submerged piezoelectric wave energy converters",
+      "url": "https://arxiv.org/abs/2612.50747",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "d18d71db9015fb349215470b",
+      "title": "Simultaneous Multimodal Operando Imaging Links Local Electrical, Mechanical, and Morphological Response to Organic Electrochemical Transistor Operation",
+      "url": "https://arxiv.org/abs/2601.05179",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "8e3ac5a750c1e925708d340e",
+      "title": "MBE growth versus sputter deposition: Impact of substrate and microstructure on CISS and MIPAC effects",
+      "url": "https://arxiv.org/abs/2606.28508",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "02990a14eee1f4071c030876",
+      "title": "First-principles Study of Structural and Electronic Properties of Mn-doped Cu2NiXY4 (X=Sn, Ge, Si; Y=S, Se) Chalcogenide Semiconductors",
+      "url": "https://arxiv.org/abs/2607.13846",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "869d603755ec0471ccf2defd",
+      "title": "Claude-SpinDynamics: a cross-platform, dual-precision CPU/GPU micromagnetic simulator with native mumax3 script compatibility",
+      "url": "https://arxiv.org/abs/2608.15253",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "ccb0dcbd45745856526c0393",
+      "title": "A self-learning scientific agent for X-ray diffraction",
+      "url": "https://arxiv.org/abs/2610.07862",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "8a448fded7944d70eb18b224",
+      "title": "Surface free energy of CsPbBr$_3$ perovskites from molecular simulations",
+      "url": "https://arxiv.org/abs/2612.04144",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "2ed87843b9e98c2fee0530c2",
+      "title": "Strength at high temperatures: what we still don't know about anomalous yielding in L12 intermetallics and Ni-based superalloys",
+      "url": "https://arxiv.org/abs/2612.13107",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fbe071a15797ca61cd07581d",
+      "title": "Ab initio study of collective dynamics in molten CuCl",
+      "url": "https://arxiv.org/abs/2612.38893",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "505ea591bd6e2dad42649e5c",
+      "title": "A relativistic origin of chirality",
+      "url": "https://arxiv.org/abs/2612.39542",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "5397f6ff74abac30ae8d757c",
+      "title": "Error budget of a closed-form switching formula for in-plane spin-orbit-torque memory",
+      "url": "https://arxiv.org/abs/2612.44528",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "4fa597c35d82b7ae47150efe",
+      "title": "Higher-order, generically complete, continuous, and polynomial-time invariants of crystalline materials",
+      "url": "https://arxiv.org/abs/2509.15088",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "984d62b2efcba7017fa89ce9",
+      "title": "Chiral orbital current driven topological Hall effect in Mn3Si2Te6",
+      "url": "https://arxiv.org/abs/2512.14298",
+      "source": "arXiv Materials Science",
+      "source_id": "arxiv-materials",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "materials science"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f3d2b9bc7caf7d1c4c7991d7",
+      "title": "Noise, precision, and speed in Schottky barrier mapping by ballistic electron emission microscopy",
+      "url": "https://arxiv.org/abs/2612.49375",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f5c9e4343bd129042600fb4d",
+      "title": "Topology Optimized Integrated Silicon Nitride Mode Converters in Visible Range",
+      "url": "https://arxiv.org/abs/2612.50327",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f496fc930b4ae0ce40ee77b9",
+      "title": "TopoPix: Exhaustive Topology Enumeration of One-Capacitor AMOLED Pixel Circuits With a Diode-Connected Driving TFT",
+      "url": "https://arxiv.org/abs/2612.50726",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "05168a28e69ff2ad0564f481",
+      "title": "Generalized Rayleigh high-frequency theory for the 2D Helmholtz equation in a half-space subject to a radiation condition at infinity and a Dirichlet condition on 1D periodically-uneven boundaries II. Numerical results",
+      "url": "https://arxiv.org/abs/2612.50843",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "836ca4e4cc05362b91a4e106",
+      "title": "How material oscillators work: A tutorial on the hidden inductor",
+      "url": "https://arxiv.org/abs/2612.50942",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "49329c4ee97da86e16eb1950",
+      "title": "Pilot Energy Allocation for Near-Field Physical-Layer Authentication and Range Sensing",
+      "url": "https://arxiv.org/abs/2612.49264",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "1beb861e92a307be08873225",
+      "title": "Electrical and Coherent Optical Control of Dispersive Index Enhancement in Infrared Graphene Nanoellipses",
+      "url": "https://arxiv.org/abs/2612.49285",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "d7dd91ee5c5795654c78cc07",
+      "title": "Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication",
+      "url": "https://arxiv.org/abs/2612.49887",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "fcb21d04d2e28840593ef5da",
+      "title": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
+      "url": "https://arxiv.org/abs/2612.49962",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "074a0c7d0a3ff0a33012be52",
+      "title": "Detecting the Arrow of Time in Gaussian Random Fields Near Criticality",
+      "url": "https://arxiv.org/abs/2612.50538",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "20468d670d4bfe0307fea813",
+      "title": "Transmission Characteristics of Air-Clad Polypropylene Terahertz Waveguides under Localized Heating",
+      "url": "https://arxiv.org/abs/2612.01401",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "e4af3515f49e12bee08e262b",
+      "title": "Designing Space-Time Metamaterials: The Central Role of Dispersion Engineering",
+      "url": "https://arxiv.org/abs/2511.19541",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "7d4a93acc745861128d828e5",
+      "title": "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+      "url": "https://arxiv.org/abs/2612.47534",
+      "source": "arXiv Applied Physics",
+      "source_id": "arxiv-physics",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "applied physics"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "740d066c58e2e975f08a7f81",
+      "title": "Guaranteeing System-Level Properties in Genetic Circuits with Feedback",
+      "url": "https://arxiv.org/abs/2612.49234",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "904f4df33eded2c958023134",
+      "title": "Time-Consistent Moment Certificates for Chance-Constrained Stopping",
+      "url": "https://arxiv.org/abs/2612.49261",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0fdb005c74d8d49e11521903",
+      "title": "Microwave Inactivation of Respiratory Viruses: An Overall Assessment",
+      "url": "https://arxiv.org/abs/2612.49423",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "2063db9cd0df266bae5661bf",
+      "title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
+      "url": "https://arxiv.org/abs/2612.49444",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "5f5fb6aabc2a35d6226024f8",
+      "title": "From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools",
+      "url": "https://arxiv.org/abs/2612.49457",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "5ecb8aa3c4611e846a17de98",
+      "title": "Performance-Guaranteed Dimension Reduction for Vehicle Scheduling at a Shared Conflict Area",
+      "url": "https://arxiv.org/abs/2612.49516",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b64d8799091285cde766c24f",
+      "title": "Distributed Pursuit for Encirclement and Capture via Robust Control Barrier Functions",
+      "url": "https://arxiv.org/abs/2612.49520",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "1e9514938890fd30d44c0934",
+      "title": "Sparse Optimization for Targeted Demand Response Planning under Capacity-Driven Reliability Risks",
+      "url": "https://arxiv.org/abs/2612.49525",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f8e358f61f479eec5477063d",
+      "title": "Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation",
+      "url": "https://arxiv.org/abs/2612.49596",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "ea2c1f2f00ad4d35be0fe5a6",
+      "title": "Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages",
+      "url": "https://arxiv.org/abs/2612.49637",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0da2d574538bbb7ea9444efa",
+      "title": "Temperature-Based Predictive Workload Distribution in Data Centers",
+      "url": "https://arxiv.org/abs/2612.49663",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "d9721351e04e041a12650eb1",
+      "title": "Quantifying Global Risks of Small-Signal Instability in Grid-Connected DFIG Wind Farms",
+      "url": "https://arxiv.org/abs/2612.49685",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "4855c378db3cbcc9911221ef",
+      "title": "A Gate-Driven Multistage Op-amp for Low Power Biomedical Instrumentation in 180 nm CMOS",
+      "url": "https://arxiv.org/abs/2612.49746",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0b2d7fd399f7feeb51de8d30",
+      "title": "Ambiguity-Free Geometric Approach to Deep-Space Navigation Using Angles-Only Measurements",
+      "url": "https://arxiv.org/abs/2612.49769",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "c6c55b7b745df8bfb2d49de7",
+      "title": "Angles-Only Deep-Space Initial Orbit Determination: Branch-Point-Regularized Contour Integration",
+      "url": "https://arxiv.org/abs/2612.49785",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "717a7e5be20b0c467a536911",
+      "title": "Common Strictly Positive Real Numerators for Interval Polynomials with an Uncertain Leading Coefficient",
+      "url": "https://arxiv.org/abs/2612.49883",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "234bc751a09875ced7813c8f",
+      "title": "Graph Neural Modeling for a Class of Networked Lorenz Attractors with Multi-Regime Dynamics",
+      "url": "https://arxiv.org/abs/2612.49928",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "8aaaaf4529436327ee3fa431",
+      "title": "A Generalized Finite-Element Formulation of Steady-State Power Flow Across Devices, Power Plants, and Recursive Subnetworks",
+      "url": "https://arxiv.org/abs/2612.49967",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "351c267619722a9d19290afd",
+      "title": "Grakone: A GPU-Native Differentiable Conic Solver for Decision-Focused Learning in Power Systems",
+      "url": "https://arxiv.org/abs/2612.50094",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "79bd775c6316046461aa5b47",
+      "title": "Admission Region of Periodic AI Training Loads: Analytical Boundary in Amplitude and Frequency (Long Version)",
+      "url": "https://arxiv.org/abs/2612.50220",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "38fd72e962fba2b740487a55",
+      "title": "ResCert: Dual-Seam Auditing of Specification Gaming in Lean 4 Proof-Carrying Code",
+      "url": "https://arxiv.org/abs/2612.50385",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "22f11232303b325772e688f3",
+      "title": "A Study of the Nonlinear Dynamics of Alternating Least Squares as Applied to Bayesian Subspace Identification",
+      "url": "https://arxiv.org/abs/2612.50603",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "d485a678d8ad3ad8a00d7e59",
+      "title": "Designing Bursting Types on the Nyquist Plot",
+      "url": "https://arxiv.org/abs/2612.50623",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "b820cd2a55ca67cf44da0fd4",
+      "title": "AI-Based, Hybrid and Classical PDE Solvers for Porous-Media Flow in Petroleum Engineering: A Critical Systematic Review with Verified Case Studies",
+      "url": "https://arxiv.org/abs/2612.51069",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "f66990f1fc5ebed0fafb9a31",
+      "title": "Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking",
+      "url": "https://arxiv.org/abs/2612.51120",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "2c2d99d034b3e213c9d5454a",
+      "title": "Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models",
+      "url": "https://arxiv.org/abs/2612.49235",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "48f4da8b3f5fe7807a9c9ceb",
+      "title": "Longitudinal Flight-Control Testing of a Fixed-Wing Vehicle Using Predictive Cost Adaptive Control",
+      "url": "https://arxiv.org/abs/2612.49248",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "3394ba30b15b72f749f9f97e",
+      "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "110a9c89ce2058bd305c8152",
+      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.49260",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "dcb68cecef223fad580cee17",
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "3bcbc1b742e044b96e416b65",
+      "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+      "url": "https://arxiv.org/abs/2612.49425",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a5446b2d18fef8b642218eed",
+      "title": "Improving Observability of Merchant Vessel Daily Operational Reports using Physics-informed methods and sequential Bayesian estimation",
+      "url": "https://arxiv.org/abs/2612.49544",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "dd0cf749d461b4e0944e0132",
+      "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+      "url": "https://arxiv.org/abs/2612.50227",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "acb892a0dc6892c2674ace94",
+      "title": "Tight out-of-distribution assessment and certification of learning-based methods",
+      "url": "https://arxiv.org/abs/2612.50624",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0da2611ebcf8d2c998191c34",
+      "title": "LoopSPICE: Modified Loop Analysis for Transistor-Level Circuit Simulation, Stability Localization, and Stabilization",
+      "url": "https://arxiv.org/abs/2612.50653",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "57086712a2f7897d08437143",
+      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.50930",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "1f3a189147ff5b14e0f94968",
+      "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+      "url": "https://arxiv.org/abs/2612.51110",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "e7781d6be543c7b8508d4c41",
+      "title": "Expanding First-Swing Stability Regions in 100% Inverter-Based Inertia-Free Power Systems",
+      "url": "https://arxiv.org/abs/2207.03292",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "6f66e596116f7202ebc93528",
+      "title": "Learning-Based Measurement-Robust Control Barrier Functions for Obstacle Avoidance under State Estimation Error",
+      "url": "https://arxiv.org/abs/2608.20467",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "6336f96f29d0773d15aa1f7c",
+      "title": "Complete Characterization of Minimum-Order Functional Observers from Darouach to Luenberger",
+      "url": "https://arxiv.org/abs/2609.37992",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "9ca3efd7e591fd8e1a9288c9",
+      "title": "Safe Distributional Reinforcement Learning for OPF in Unbalanced Distribution Systems with PSCOPs",
+      "url": "https://arxiv.org/abs/2611.22220",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "0f77d65b86521c07c3d03fe9",
+      "title": "Automated Space Mission Design via Agentic Loops",
+      "url": "https://arxiv.org/abs/2612.25639",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a1f5c70f8ba426d3c17e5c37",
+      "title": "When does a Brownian gyrator have a minimum cycle period for positive work?",
+      "url": "https://arxiv.org/abs/2612.36089",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "438ff280e6f568619221e577",
+      "title": "A Negative Answer to the Carrasco Conjecture in Continuous Time",
+      "url": "https://arxiv.org/abs/2612.40107",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "3c5eac9e91d7b16b932f950c",
+      "title": "Geometric Convergence of a Single-Loop Actor-Critic Iteration for Discrete-Time LQR",
+      "url": "https://arxiv.org/abs/2612.43293",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "516c6c7f6e06b4f2377385b0",
+      "title": "Sharp Order Thresholds for Robust Strictly Positive Real Synthesis of Interval Polynomials",
+      "url": "https://arxiv.org/abs/2612.43486",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a7a8653da68f3371a388d29a",
+      "title": "Minimum-Displacement Safe Admission to Open Formations Under Fixed Deadlines",
+      "url": "https://arxiv.org/abs/2612.48141",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "8d7d0f6337f4ba66b7a19e9b",
+      "title": "A Case for Dataset Specific Profiling",
+      "url": "https://arxiv.org/abs/2208.03315",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "6d76b4107951a466246cf31b",
+      "title": "Rethinking Strict Dissipativity for Economic MPC",
+      "url": "https://arxiv.org/abs/2603.08535",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "a85cbd4b67f86d10825fe970",
+      "title": "jaxdae: A JAX-native Differentiable Solver for Differential-Algebraic Equations in Coupled Multi-physics",
+      "url": "https://arxiv.org/abs/2607.23202",
+      "source": "arXiv Systems and Control",
+      "source_id": "arxiv-systems",
+      "published_at": "2027-01-01T05:00:00Z",
+      "topics": [
+        "systems and control"
+      ],
+      "domains": [
+        "research",
+        "technology"
+      ],
+      "summary": "",
+      "jurisdiction": "International",
+      "source_type": "research preprints",
+      "language": "en"
+    },
+    {
+      "id": "4236b939a050bf1d41dea6ef",
+      "title": "Operating Status for Friday, January 01, 2027",
+      "url": "https://www.cafc.uscourts.gov/operating-status-for-january-01-2027/",
+      "source": "US Federal Circuit general notices",
+      "source_id": "us-cafc-notices",
+      "published_at": "2026-12-31T16:45:02Z",
+      "topics": [
+        "court announcements"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "United States",
+      "source_type": "court",
+      "language": "en"
+    },
+    {
+      "id": "7edc917a88da97ea7076bc8a",
+      "title": "26-1802: SPORTSCASTR INC. v. SQUIRES [ORDER], Nonprecedential",
+      "url": "https://www.cafc.uscourts.gov/12-31-2026-26-1802-sportscastr-inc-v-squires-order-26-1802-order-12-31-2026_2808843/",
+      "source": "US Federal Circuit opinions and orders",
+      "source_id": "us-cafc-opinions",
+      "published_at": "2026-12-31T16:00:08Z",
+      "topics": [
+        "court opinions"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "United States",
+      "source_type": "court",
+      "language": "en"
+    },
+    {
+      "id": "8807e63e4f1cfc7bf9146850",
+      "title": "26-1369: CAI v. HHS [OPINION], Nonprecedential",
+      "url": "https://www.cafc.uscourts.gov/12-31-2026-26-1369-cai-v-hhs-opinion-26-1369-opinion-12-31-2026_2808491/",
+      "source": "US Federal Circuit opinions and orders",
+      "source_id": "us-cafc-opinions",
+      "published_at": "2026-12-31T10:10:07Z",
+      "topics": [
+        "court opinions"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "United States",
+      "source_type": "court",
+      "language": "en"
+    },
+    {
+      "id": "bc4373607774a4adf7bcfca0",
+      "title": "25-1394: ALLISON v. COLLINS [OPINION], Nonprecedential",
+      "url": "https://www.cafc.uscourts.gov/12-31-2026-25-1394-allison-v-collins-opinion-25-1394-opinion-12-31-2026_2808471/",
+      "source": "US Federal Circuit opinions and orders",
+      "source_id": "us-cafc-opinions",
+      "published_at": "2026-12-31T10:00:22Z",
+      "topics": [
+        "court opinions"
+      ],
+      "domains": [
+        "commercial"
+      ],
+      "summary": "",
+      "jurisdiction": "United States",
+      "source_type": "court",
+      "language": "en"
+    },
     {
       "id": "87aeb6456996aee2727dd0ce",
       "title": "HieraPG: Hierarchical Point-Group Experts for Precise Equivariant Crystal Property Prediction",
@@ -1612,25 +4021,6 @@
       "language": "en"
     },
     {
-      "id": "7d4a93acc745861128d828e5",
-      "title": "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
-      "url": "https://arxiv.org/abs/2612.47534",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-31T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
       "id": "098e264ae18c5483ebb51956",
       "title": "Ultrafast Anisotropic Optical Nonlinearity Enabled by a Strongly Coupled Dielectric Metasurface",
       "url": "https://arxiv.org/abs/2612.47969",
@@ -1862,25 +4252,6 @@
       "id": "7add35401e0a3d9a59968d4c",
       "title": "From Aggregation to Approximate Algebraic Reductions of Finite Markov Chains",
       "url": "https://arxiv.org/abs/2612.48136",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-31T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a7a8653da68f3371a388d29a",
-      "title": "Minimum-Displacement Safe Admission to Open Formations Under Fixed Deadlines",
-      "url": "https://arxiv.org/abs/2612.48141",
       "source": "arXiv Systems and Control",
       "source_id": "arxiv-systems",
       "published_at": "2026-12-31T05:00:00Z",
@@ -4479,25 +6850,6 @@
       "language": "en"
     },
     {
-      "id": "6336f96f29d0773d15aa1f7c",
-      "title": "Complete Characterization of Minimum-Order Functional Observers from Darouach to Luenberger",
-      "url": "https://arxiv.org/abs/2609.37992",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-30T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
       "id": "c3c58a63bc66b4008690f7f8",
       "title": "LLM eBay: A Simple and Truthful Marketplace for Fine-Tuned LLMs Trading",
       "url": "https://arxiv.org/abs/2610.39347",
@@ -5670,25 +8022,6 @@
       "language": "en"
     },
     {
-      "id": "5397f6ff74abac30ae8d757c",
-      "title": "Error budget of a closed-form switching formula for in-plane spin-orbit-torque memory",
-      "url": "https://arxiv.org/abs/2612.44528",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
       "id": "d591e8d265a1bcf228cd231b",
       "title": "ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials",
       "url": "https://arxiv.org/abs/2612.44565",
@@ -5716,2343 +8049,6 @@
       "published_at": "2026-12-29T05:00:00Z",
       "topics": [
         "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "29d7184df96ca7dbd147d8a3",
-      "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
-      "url": "https://arxiv.org/abs/2612.44573",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "5b75a29efb8efd02992ed047",
-      "title": "Emergent domain wall induced electron states on the surface of easy-plane magnetic materials with strong spin-orbit coupling",
-      "url": "https://arxiv.org/abs/2612.44667",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "8663bfb6c38886233a711353",
-      "title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
-      "url": "https://arxiv.org/abs/2612.44679",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "ddb8897706fc28eafe085b3b",
-      "title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
-      "url": "https://arxiv.org/abs/2612.44716",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "48ae8dccf8a704b3decd1c27",
-      "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
-      "url": "https://arxiv.org/abs/2612.44744",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "93755f816a234c1611158058",
-      "title": "Strong lattice anharmonicity and band convergence driven p-type thermoelectric performance in layered CuBiSeI2",
-      "url": "https://arxiv.org/abs/2612.44745",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "d6ed77268f9e0f5e3fb94585",
-      "title": "Assessing the Contribution of Local Mechanical Mismatch to Three-Dimensional Mechanical-Property Clustering",
-      "url": "https://arxiv.org/abs/2612.44812",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7f1ad3808586e0d8b8c93716",
-      "title": "Precursor elastic softening and electrostrictive coupling in cubic BaTiO$_3$",
-      "url": "https://arxiv.org/abs/2612.44932",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "88a8e7421afde85d6b9ec82b",
-      "title": "Multilayer-enabled on-surface photopolymerization of diaza-polyphenylene",
-      "url": "https://arxiv.org/abs/2612.44959",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "33f4adf33ac9bb5c13a7a279",
-      "title": "Topology and Curvature in Carbon Lattices: From Two-Dimensional Allotropes to Nanotubes",
-      "url": "https://arxiv.org/abs/2612.45181",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "79c02395f4dfff0b4dc506ac",
-      "title": "Resolving ferroelectric domains in epitaxial hafnia",
-      "url": "https://arxiv.org/abs/2612.45284",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3d7599bac17c0d5ad757180f",
-      "title": "Microlocal Derivation of Low-Energy Effective Models for Tight-Binding Operators on Locally Deformed Lattices",
-      "url": "https://arxiv.org/abs/2612.41552",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "de05fa4b5585c40c68ca2e68",
-      "title": "Experimental investigation of rate-limiting mechanisms in high-temperature combustion of millimetre-sized iron particles",
-      "url": "https://arxiv.org/abs/2612.41570",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0a4edbefb00fb35ee169bdfc",
-      "title": "NEGF Method for Transport in Devices with Superconducting Elements",
-      "url": "https://arxiv.org/abs/2612.41751",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "c09a36d5432005fa54077c75",
-      "title": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
-      "url": "https://arxiv.org/abs/2612.42068",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "653eef2aaceb1b8adc63c90e",
-      "title": "Learning Matter from Differentiable Nuclear Charge Measures with Exact Superposition Equivalence",
-      "url": "https://arxiv.org/abs/2612.42117",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "b7f3debae2ad794c87dbefde",
-      "title": "FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers",
-      "url": "https://arxiv.org/abs/2612.42133",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7363a1956bcee451b3f74d83",
-      "title": "Global technology-resolved mapping enables differentiated photovoltaic recycling",
-      "url": "https://arxiv.org/abs/2612.42275",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "090fc26cdb5a687ea002b6de",
-      "title": "FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research",
-      "url": "https://arxiv.org/abs/2612.42468",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "4fb18c1089bcbd74b8544c0f",
-      "title": "Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium",
-      "url": "https://arxiv.org/abs/2612.42873",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "5317a4fe3f42d2e2978ae256",
-      "title": "Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals",
-      "url": "https://arxiv.org/abs/2612.42948",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "28ea7143633c6cf0c5f8b57c",
-      "title": "Pressure-Tuned Magnetic Phonons via Crystal-Field Coupling in a Spin-Orbit-Entangled Magnet",
-      "url": "https://arxiv.org/abs/2612.43212",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9bf28cffcb9a6bdada06c8f2",
-      "title": "$\\Delta$-Learning Evolution for Chemical Discovery",
-      "url": "https://arxiv.org/abs/2612.43427",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "2f55ec850aa68af91c9d1ab7",
-      "title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning",
-      "url": "https://arxiv.org/abs/2612.43577",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7763b114a8a2c9c9219cb608",
-      "title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
-      "url": "https://arxiv.org/abs/2612.43635",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a6f632880a88ecd35bfb734c",
-      "title": "Inverse scaling of shear band width with yield stress in metallic glass composites",
-      "url": "https://arxiv.org/abs/2612.43738",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a4f1febf76d5fe2957553de0",
-      "title": "Endorsing and extending the Kolmogorov approach to randomly rough contacts: distributions and spatial correlations of gap, stress, and displacement",
-      "url": "https://arxiv.org/abs/2612.43834",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "e46354ce20d5e2eaf8d74a55",
-      "title": "Hybrid Functionals for Covalent and Molecular Crystals at the All-Electron Basis-Set and Thermodynamic Limits",
-      "url": "https://arxiv.org/abs/2612.43953",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "bccbcd58f575dde67302f70d",
-      "title": "Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension",
-      "url": "https://arxiv.org/abs/2612.43973",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0629cb8188fca996a06e8026",
-      "title": "Which observables reveal implementation errors in computational solid mechanics? Five reference problems and a fault-injection study",
-      "url": "https://arxiv.org/abs/2612.43995",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "171baa75ae3df6532224027e",
-      "title": "Spin-orbit coupling, stacking and disorder in kagome Dirac spin liquid candidates: tests in herbertsmithite, yttrium bromide and Zn-barlowite",
-      "url": "https://arxiv.org/abs/2612.44309",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "8523b9b5b98579ad974abc78",
-      "title": "Nonlinear Electrical Spin Generation in Centrosymmetric Noncollinear Magnets",
-      "url": "https://arxiv.org/abs/2612.44348",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f89cfd5280d8a24510783b12",
-      "title": "SALMONpy: A modular platform for light-matter simulations and AI-assisted research",
-      "url": "https://arxiv.org/abs/2612.44449",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "1db3e7e53f27f60856b0bf10",
-      "title": "Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.44461",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "b5c193e6cae3abcd956d59a9",
-      "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
-      "url": "https://arxiv.org/abs/2612.44665",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "cc5a80b51818f3f147cae150",
-      "title": "Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin",
-      "url": "https://arxiv.org/abs/2612.44831",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "bd48ffd9c68ce4be3cb98830",
-      "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
-      "url": "https://arxiv.org/abs/2612.44902",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0383af0af73848eddf0b1b98",
-      "title": "How operational grammars shape the discovery of process trajectories in lithium-ion battery charging",
-      "url": "https://arxiv.org/abs/2612.44974",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "56fb18b9da8552148f52e580",
-      "title": "Hidden Local Symmetry Breaking and the Evolution from Long-Range Order to Short-Range Magnetic Correlations in Mg\\textsuperscript{2+}-Substituted Mn\\textsubscript{3}TeO\\textsubscript{6}",
-      "url": "https://arxiv.org/abs/2612.45197",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "55c817baab81c0b76423c63e",
-      "title": "Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks",
-      "url": "https://arxiv.org/abs/2612.45200",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "e91f31ecdb4920f806793fa6",
-      "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
-      "url": "https://arxiv.org/abs/2612.45240",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3d7b0ec671f296744d2c50ce",
-      "title": "Magnetism and magnetocaloric properties of Co$_{1-x}$Mn$_x$Cr$_2$O$_4$",
-      "url": "https://arxiv.org/abs/2309.16168",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "4e48586b9e3447ad868619e5",
-      "title": "SpinPSO: A computational optimization workflow for identifying noncollinear magnetic ground states from first principles",
-      "url": "https://arxiv.org/abs/2310.01383",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7552a28de68961c9d8b2e9c2",
-      "title": "Electron-Phonon Scattering Enhances Chirality-Induced Spin Selectivity beyond the Edelstein Effect",
-      "url": "https://arxiv.org/abs/2508.03886",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "dffe994367e9310683691d7b",
-      "title": "Weak Electronic One-Dimensionality of Ta4SiTe4 Underlying its Giant Thermoelectric Performance",
-      "url": "https://arxiv.org/abs/2602.05369",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9177e75f8f3350d85b43a10a",
-      "title": "Surface Variables Description of Axion Topological Materials",
-      "url": "https://arxiv.org/abs/2607.10509",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "19c9bd7c347fe668145d6774",
-      "title": "Universal Thermodynamic Interatomic Potentials for Crystalline Materials",
-      "url": "https://arxiv.org/abs/2608.14502",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f33c20a7df2f119141de30c7",
-      "title": "Dynamic Magnetic Pair-Density Function of a One-Dimensional Ferromagnet",
-      "url": "https://arxiv.org/abs/2608.21759",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "68e5b163915dabc40793d3e4",
-      "title": "Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced $\\gamma'$ solvus temperature",
-      "url": "https://arxiv.org/abs/2609.27405",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "d8bb6c7d6f195d46bc2f87a9",
-      "title": "Hierarchical Fourier Phase Projection for Local Electronic Observables",
-      "url": "https://arxiv.org/abs/2609.37814",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "cdf8cd43fd13eb3aa7daced0",
-      "title": "Humidity-Dependent Kinetic Trapping in $\\rm FAPbI_3$ Phase Transitions",
-      "url": "https://arxiv.org/abs/2611.16147",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "c7c9241145fc9ac22d083b92",
-      "title": "Intelligent Imaging of Thermal Transport in Nanostructures",
-      "url": "https://arxiv.org/abs/2611.25779",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f79077b10c0083acac8d6c51",
-      "title": "Differentiable Coercivity",
-      "url": "https://arxiv.org/abs/2612.02899",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "556a78c6455325aa329eeaa2",
-      "title": "Sublattice-resolved transport and tunable momentum-selective tunneling in antiferromagnetic Mn\\(_3\\)Ge/BN/Mn\\(_3\\)Ge junctions",
-      "url": "https://arxiv.org/abs/2612.07171",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7c49c82aaf27d9435980d3d0",
-      "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
-      "url": "https://arxiv.org/abs/2612.39506",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "748e3c389a6a39c688dac027",
-      "title": "Finite Element-Guided Reinforcement Learning for Scan Order Optimisation in Laser Directed Energy Deposition",
-      "url": "https://arxiv.org/abs/2605.25063",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "1e428bf7094d1531ffb7109c",
-      "title": "Stability Analysis of Superconductivity in $\\textit{P6/mmm}$-LaSc$_2$H$_{24}$ and its Experimental Reproducibility Rate from La-Sc Alloys",
-      "url": "https://arxiv.org/abs/2605.29985",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "5c0cef60c44a3d10e6b736c2",
-      "title": "Universal Machine-learning Molecular Dynamics at the Speed of Empirical Potentials",
-      "url": "https://arxiv.org/abs/2608.19041",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "52b1b18897220d611ac69917",
-      "title": "Mixture of Polyconvex Neural Potentials for Parametric Hyperelasticity: Towards Foundation Material Models",
-      "url": "https://arxiv.org/abs/2609.00359",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a0e3257c70a40ec5ae98ebfe",
-      "title": "Floquet-Plasmon Enhanced Charge Transfer at Catalytic Interfaces",
-      "url": "https://arxiv.org/abs/2609.19117",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "c177a21d74d7e77f413d4dff",
-      "title": "Dynamic Hotspot Migration and Self-Induced Resonances in Ultrafast Laser-Irradiated Silicon Thin Films",
-      "url": "https://arxiv.org/abs/2610.25079",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "b3fe559c862d7dc8cf6d605d",
-      "title": "Low-field dephasing time of an optically polarized NV$^-$ spin bath beyond the P1 limit in diamond: a cluster-correlation-expansion and exact spin-bath study",
-      "url": "https://arxiv.org/abs/2610.29279",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "46f7de3080725c12affef895",
-      "title": "Quantifying out-of-distribution data severity with Wasserstein distances: benchmarking large language models for alloy property prediction",
-      "url": "https://arxiv.org/abs/2611.03767",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "268db45f9d2e831cd50773bb",
-      "title": "A computer-assisted proof of one-cell snaking and lattice trapping for a nonlinear square lattice",
-      "url": "https://arxiv.org/abs/2611.33208",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "79dfcd1afe0068e91f8c6fcf",
-      "title": "Thermal coupling trades amplitude for spatial information in a multi-task VO$_2$ neuristor array",
-      "url": "https://arxiv.org/abs/2612.09692",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "90c5bb41911ba8eba6d0907a",
-      "title": "Spin splitting in altermagnets has no new origin",
-      "url": "https://arxiv.org/abs/2612.09988",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f3022533965c530b3a67dbdd",
-      "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
-      "url": "https://arxiv.org/abs/2612.33421",
-      "source": "arXiv Materials Science",
-      "source_id": "arxiv-materials",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "materials science"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7b0b764428ce9f244adfb151",
-      "title": "Transmission Lens for Ultrasound Focusing in Water",
-      "url": "https://arxiv.org/abs/2612.42427",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a61bab9b3ed590a8604b257c",
-      "title": "Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $\\beta$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky Barrier Diodes",
-      "url": "https://arxiv.org/abs/2612.42509",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "b8ba1e994bbd71b8e4cbe1e7",
-      "title": "Multiple Cell Upset Statistics in Nanoscale Digital Circuits: Information Entropy Approach",
-      "url": "https://arxiv.org/abs/2612.44845",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "50edbbed286c056a76f5c2eb",
-      "title": "Quantum Computing for Fluid Turbulence",
-      "url": "https://arxiv.org/abs/2612.41555",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "95e709054ea12adef0212ba6",
-      "title": "Quantum Antennas beyond the Chu Limit",
-      "url": "https://arxiv.org/abs/2612.42218",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "35d9164838d3e887ff16ed0c",
-      "title": "Vibration-Based Condition Monitoring of Rotating Blades in Aero-Engines: A Review",
-      "url": "https://arxiv.org/abs/2612.42989",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "e32a726a4256ef4ffabef186",
-      "title": "Effects of ferromagnetic-core coupling and applied field orientation on AC loss and dynamic resistance in DC-carrying REBCO double-pancake coils",
-      "url": "https://arxiv.org/abs/2612.44213",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "f4fcad34422010b057592fdb",
-      "title": "The Betz Limit as an Artifact of an Unjustified Assumption in Momentum Theory",
-      "url": "https://arxiv.org/abs/2612.44880",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "de38f48bbbbd7fe45b09bf52",
-      "title": "A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization",
-      "url": "https://arxiv.org/abs/2612.45233",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "ea4729c0e207b5be9ca1e21c",
-      "title": "Multiple Band-Gaps and Enhanced Attenuation through the Coupling of Different Unit Cells from the Same Metamaterial: the Dual Cell method",
-      "url": "https://arxiv.org/abs/2607.10916",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3090bec7936448e06b3d1b81",
-      "title": "A reconstructable dataset of frequency-selective surface geometries and simulated scattering responses",
-      "url": "https://arxiv.org/abs/2609.30787",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "65eb590837018c46f0fe4569",
-      "title": "Nonlinear Mode Coupling in Silicon Nitride Membrane Resonators",
-      "url": "https://arxiv.org/abs/2603.08689",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "326d3e90423389994842f46b",
-      "title": "Spectral unification of symmetrical quartic dynamics via complex time",
-      "url": "https://arxiv.org/abs/2607.07731",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "aa0658f612682e51cda335ce",
-      "title": "Reconfigurable Linear Optical Transformations in a Single Integrated Multimode Waveguide",
-      "url": "https://arxiv.org/abs/2609.32683",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "863babe3043616f840abe424",
-      "title": "cuNIBS: fast, feasible and reproducible TMS electric-field modeling for personalized coil placement",
-      "url": "https://arxiv.org/abs/2612.14994",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "1417def3c0127f8a8115ac3c",
-      "title": "Gradient recovery at tissue interfaces: a source of variation in transcranial magnetic stimulation electric-field modeling",
-      "url": "https://arxiv.org/abs/2612.15009",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "be76bd646a5c633551b0ab91",
-      "title": "Enhanced Spectroscopies in the Ultraviolet Spectral Range: Materials, Mechanisms and Applications",
-      "url": "https://arxiv.org/abs/2612.36684",
-      "source": "arXiv Applied Physics",
-      "source_id": "arxiv-physics",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "applied physics"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9b6da2aabfd0615439e0d93f",
-      "title": "Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix",
-      "url": "https://arxiv.org/abs/2612.41504",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "87fd0f2086beedd391dde19e",
-      "title": "Zonotope Trees: Robust Motion Planning via Backward Reachability",
-      "url": "https://arxiv.org/abs/2612.41560",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "85ae7f3d29afee1b5acd7d30",
-      "title": "Generalized Integrator-Based Flux Observation, State Estimation, and Control of AC Machine Drives: A Review",
-      "url": "https://arxiv.org/abs/2612.41700",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "36c3d580e02d4c12f627a470",
-      "title": "PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis",
-      "url": "https://arxiv.org/abs/2612.41756",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "091b535439eb37d6d5355c10",
-      "title": "Contractive Transformers for Three-Body Trajectory Optimization with Conformally Certified Predictions",
-      "url": "https://arxiv.org/abs/2612.41818",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "bedc36d14a02d017eb56ed92",
-      "title": "UNsim-MFD: An open source hybrid differentiable traffic simulator with link transmission model and MFD-based bathtub model---a technical overview",
-      "url": "https://arxiv.org/abs/2612.42081",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "992964b836be49eab9dece31",
-      "title": "Modeling Household-Level Effects of Demand Response in District-Heated Multi-Apartment Buildings",
-      "url": "https://arxiv.org/abs/2612.42173",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "2d64877527ba2aa771a80366",
-      "title": "Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes",
-      "url": "https://arxiv.org/abs/2612.42181",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "ab9996a34edb19beeb154779",
-      "title": "Algorithms of the Spectral Method for Analyzing Control Systems in Unbounded Domains of Time and Phase Coordinates",
-      "url": "https://arxiv.org/abs/2612.42268",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "29a46e71f03dcc407c8ab00d",
-      "title": "Learning Controllers with Certified Regions of Attraction via Fitted Value Iteration and Second-Order Taylor Bounds",
-      "url": "https://arxiv.org/abs/2612.42447",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "1bd0318a078c75402a96145b",
-      "title": "Adaptive Frequency Trajectory Envelopes for Scheduling Low-Inertia Power Systems With Frequency Security Guarantees",
-      "url": "https://arxiv.org/abs/2612.42628",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "73a5d47e84c836ad35148f0f",
-      "title": "Distributed Economic Dispatch in Lossy DC Microgrids: A Determinant Identity and Price Feedback Across Weakly Communicating Areas",
-      "url": "https://arxiv.org/abs/2612.42762",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "6719bba57691a04ffc4ec160",
-      "title": "When Can a Control Problem Be Turned into an LMI? Algebraic and Topological Obstructions to Convexification",
-      "url": "https://arxiv.org/abs/2612.42821",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0f40d81c6fa95381b86dce6e",
-      "title": "Multi-Arm Coordination With Unknown Payloads Using Self-Organizing Rough Neural Networks",
-      "url": "https://arxiv.org/abs/2612.42899",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "8ac19211b4f164a9e750c7d9",
-      "title": "Two new algebraic observers for non-uniformly observable state-affine systems",
-      "url": "https://arxiv.org/abs/2612.43248",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "d43146f5240abb8ff326f8e6",
-      "title": "Intelligent Electromagnetic Environment Twin for 6G: Autonomous Generation, Control, and Evolution",
-      "url": "https://arxiv.org/abs/2612.43287",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3c5eac9e91d7b16b932f950c",
-      "title": "Geometric Convergence of a Single-Loop Actor--Critic Iteration for Discrete-Time LQR",
-      "url": "https://arxiv.org/abs/2612.43293",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "d6160d7f8781edb429ef1957",
-      "title": "An Estimation-Based Disturbance Rejection Approach to Enhance the Performance of Modern Data Centers Supplying AI Workloads",
-      "url": "https://arxiv.org/abs/2612.43305",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "516c6c7f6e06b4f2377385b0",
-      "title": "Sharp Order Thresholds for Robust Strictly Positive Real Synthesis of Interval Polynomials",
-      "url": "https://arxiv.org/abs/2612.43486",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "4d26a36d6344e77d662893cb",
-      "title": "Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.43513",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a9d25460ecc6575f6ac6c466",
-      "title": "Physics-Informed AI and Stochastic Hybrid Systems for Early Contingency Detection in Data Center-Integrated Power Grids",
-      "url": "https://arxiv.org/abs/2612.43933",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "d4f7c0bc236180222becb601",
-      "title": "Economic Dispatch With Coordinated Computing and Cooling Demand Response From Data Centers",
-      "url": "https://arxiv.org/abs/2612.43939",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "bd7a846e98ff07cc2eabf410",
-      "title": "Rare High-Delay Events with Multi-Operator Packet Replication: An Analysis of Field Measurements on Finnish Railways",
-      "url": "https://arxiv.org/abs/2612.44005",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7fee4ab433cb83cc878cfcb7",
-      "title": "PMU-Based Jacobian Estimation and Covariance Volatility Indicators for Dynamic Security Assessment with Grid-Following and Grid-Forming Inverters",
-      "url": "https://arxiv.org/abs/2612.44052",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a42625c56e6a26fe8ff2b4bf",
-      "title": "Trustworthy Task Offloading Under Partial Observability via Task-Conditioned Service-Suitability Feedback",
-      "url": "https://arxiv.org/abs/2612.44100",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "ef3ddfd04f6cc920764aa8a3",
-      "title": "A mathematical framework for improving first-year electricity delivery during onshore wind repowering",
-      "url": "https://arxiv.org/abs/2612.44133",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9649e535709a1a4fda491ccf",
-      "title": "Load Impedance Identification from Substation Voltage and Current Variance for Conservation Voltage Reduction",
-      "url": "https://arxiv.org/abs/2612.44199",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "97d14aacb1a2e473b3a57d45",
-      "title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
-      "url": "https://arxiv.org/abs/2612.44357",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "585004a4c8672aca9bbf4aca",
-      "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
-      "url": "https://arxiv.org/abs/2612.44367",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "0cc52f7bc9a09eb1b40da370",
-      "title": "MAGIC: A Magnetically Actuated General-Purpose Integrated Capsule Robot",
-      "url": "https://arxiv.org/abs/2612.44377",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "8df6e084c0cc1c33c44f2481",
-      "title": "Asymptotic Properties of Least-Squares Estimators for ARX($\\infty$) Models under Relaxed Noise Moment Conditions",
-      "url": "https://arxiv.org/abs/2612.44537",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "4501b08fbb8c87188d0ba1b1",
-      "title": "Guaranteed Transfer of Tabular Q-Learning Policies to Continuous Spaces under Incremental Stability",
-      "url": "https://arxiv.org/abs/2612.44647",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9f0d7d2edb19e1ef64cd5275",
-      "title": "PSC: A Communication-Efficient and Scalable Decentralized Coordination Framework for Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.44690",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "24039f10b2980f66dcbadfca",
-      "title": "Towards Interoperable LLM-Driven Fault Diagnosis Using Asset Administration Shells in Industry 4.0",
-      "url": "https://arxiv.org/abs/2612.44781",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "a9374697fee6e9dfb1db5c74",
-      "title": "S2S-Tune: Bridging Numerical Closed-Loop Signals and Control Knowledge for Explainable Tuning of Model Reference Adaptive Control",
-      "url": "https://arxiv.org/abs/2612.44873",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "9a6d3801b0b95a458e976ba0",
-      "title": "Quantifying Data Informativity for Behavioral System Characterization",
-      "url": "https://arxiv.org/abs/2612.45151",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "3b81d26f3090aed924948d40",
-      "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
-      "url": "https://arxiv.org/abs/2612.45163",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "2c0041e4f68bf04b681a0b3b",
-      "title": "Adaptive Rejection of Multisinusoidal Disturbances with Time-Varying Amplitudes and Frequencies in a Class of Nonlinear Systems",
-      "url": "https://arxiv.org/abs/2612.45177",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
-      ],
-      "domains": [
-        "research",
-        "technology"
-      ],
-      "summary": "",
-      "jurisdiction": "International",
-      "source_type": "research preprints",
-      "language": "en"
-    },
-    {
-      "id": "7d09a58a57e98a326d52a110",
-      "title": "Resilient Data Center Thermal Management: Cyberattacks and Real-Time Detection in Data-Center Cooling",
-      "url": "https://arxiv.org/abs/2612.45191",
-      "source": "arXiv Systems and Control",
-      "source_id": "arxiv-systems",
-      "published_at": "2026-12-29T05:00:00Z",
-      "topics": [
-        "systems and control"
       ],
       "domains": [
         "research",
